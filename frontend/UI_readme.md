@@ -5,7 +5,7 @@ This documentation provides a deep dive into the **SaveEnergy** frontend archite
 ## 🖼️ UI Preview (Global Dashboard)
 Below is the high-fidelity mockup of the **Eco Dashboard**, representing the core design language (Glassmorphism + Sustainability Focus) used throughout the application.
 
-![SaveEnergy Dashboard Mockup](file:///C:/Users/Admin/.gemini/antigravity/brain/2985d984-3141-446e-84e0-c73454985fc7/saveenergy_dashboard_mockup_1775722944120.png)
+![SaveEnergy Dashboard Mockup](src/assets/dashboard_preview.png)
 
 ---
 
@@ -59,28 +59,28 @@ A comprehensive view of active AWS infrastructure.
 - **State Control:** Start/Stop instances directly from the dashboard.
 - **Real-time Performance:** Live CPU usage bars (color-coded for efficiency).
 
-![Cloud Inventory Mockup](file:///C:/Users/Admin/.gemini/antigravity/brain/2985d984-3141-446e-84e0-c73454985fc7/cloud_inventory_mockup_1775723519705.png)
+![Cloud Inventory Mockup](src/assets/inventory_preview.png)
 
 ### 3. Environmental Impact (`Carbon.jsx`)
 Deep-dive sustainability analytics.
 - **Carbon Trends:** Time-series charts comparing usage vs. sustainability targets.
 - **Regional Efficiency:** Highlighting the most eco-friendly AWS regions.
 
-![Environmental Impact Mockup](file:///C:/Users/Admin/.gemini/antigravity/brain/2985d984-3141-446e-84e0-c73454985fc7/environmental_impact_mockup_1775723541721.png)
+![Environmental Impact Mockup](src/assets/carbon_preview.png)
 
 ### 4. Cost Management (`Cost.jsx`)
 Financial transparency and anomaly detection.
 - **Spending Forecast:** Predictive modeling of monthly cloud spend.
 - **Anomaly Detection:** Automated flagging of unusual cost spikes.
 
-![Cost Management Mockup](file:///C:/Users/Admin/.gemini/antigravity/brain/2985d984-3141-446e-84e0-c73454985fc7/cost_management_mockup_1775723563912.png)
+![Cost Management Mockup](src/assets/cost_preview.png)
 
 ### 5. AI Optimization Center (`Recommendations.jsx`)
 Actionable intelligence powered by AWS SageMaker.
 - **Optimization Policies:** Automated suggestions for rightsizing and idle suspension.
 - **Savings Target:** Clearly identified dollar and CO2 savings per recommendation.
 
-![Optimization Center Mockup](file:///C:/Users/Admin/.gemini/antigravity/brain/2985d984-3141-446e-84e0-c73454985fc7/optimization_center_mockup_1775723585904.png)
+![Optimization Center Mockup](src/assets/optimization_preview.png)
 
 ---
 
